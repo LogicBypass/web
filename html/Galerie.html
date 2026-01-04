@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Galerie Foto</title>
+        <!-- Bootstrap 5 CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- Bootstrap: Responsive navbar with toggler -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <span id="liveClock" class="ms-3 fw-bold text-white"></span>
+                <a class="navbar-brand" href="/index.html">
+                    <img
+                        src="/img/coffee-cup.png"
+                        alt="Coffee Cup"
+                        height="40"
+                    />
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/meniu.html">Meniu</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <!-- buton + link real -->
+                            <a
+                                href="/desprenoi.php"
+                                class="nav-link dropdown-toggle"
+                                id="aboutToggle"
+                                role="button"
+                                aria-expanded="false"
+                                >Despre Noi</a
+                            >
+
+                            <ul
+                                class="dropdown-menu"
+                                id="aboutMenu"
+                                aria-labelledby="aboutToggle"
+                            >
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="/Contact.html"
+                                        >Contact</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/Galerie.html"
+                                >Galerie</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Evenimente.html"
+                                >Evenimente</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Bootstrap: Responsive gallery section -->
+        <section class="gallery py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h1 class="display-4">Galeria Noastră</h1>
+                    <p class="lead">
+                        Descoperă imaginile trimise de clienții noștri și
+                        inspiră-te din pasiunea pentru cafea!
+                    </p>
+                </div>
+
+                <!-- Bootstrap: Responsive image grid -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <!-- Gallery Item 1 -->
+                    <div class="col">
+                        <div class="card h-100 photo">
+                            <img
+                                src="/img/gal-6.webp"
+                                class="card-img-top"
+                                alt="Imagine Cafea 1"
+                                data-bs-toggle="modal"
+                                data-bs-target="#galleryModal"
+                                data-bs-img="/img/gal-6.webp"
+                                data-bs-title="Espresso intens pentru o zi perfectă"
+                                style="cursor: pointer"
+                            />
+                            <div class="card-body">
+                                <p class="card-text">
+                                    Espresso intens pentru o zi perfectă.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 2 -->
+                    <div class="col">
+                        <div class="card h-100 photo">
+                            <img
+                                src="/img/3.webp"
+                                class="card-img-top"
+                                alt="Imagine Cafea 2"
+                                data-bs-toggle="modal"
+                                data-bs-target="#galleryModal"
+                                data-bs-img="/img/3.webp"
+                                data-bs-title="Latte art – o artă de savurat"
+                                style="cursor: pointer"
+                            />
+                            <div class="card-body">
+                                <p class="card-text">
+                                    Latte art – o artă de savurat.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 3 -->
+                    <div class="col">
+                        <div class="card h-100 photo">
+                            <img
+                                src="/img/gal-3.webp"
+                                class="card-img-top"
+                                alt="Imagine Cafea 3"
+                                data-bs-toggle="modal"
+                                data-bs-target="#galleryModal"
+                                data-bs-img="/img/gal-3.webp"
+                                data-bs-title="Frumusețea unei cafele la filtru"
+                                style="cursor: pointer"
+                            />
+                            <div class="card-body">
+                                <p class="card-text">
+                                    Frumusețea unei cafele la filtru.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 4 -->
+                    <div class="col">
+                        <div class="card h-100 photo">
+                            <img
+                                src="/img/5.webp"
+                                class="card-img-top"
+                                alt="Imagine Cafea 4"
+                                data-bs-toggle="modal"
+                                data-bs-target="#galleryModal"
+                                data-bs-img="/img/5.webp"
+                                data-bs-title="Cafea cu gheață pentru zilele calde"
+                                style="cursor: pointer"
+                            />
+                            <div class="card-body">
+                                <p class="card-text">
+                                    Cafea cu gheață pentru zilele calde.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5 -->
+                    <div class="col">
+                        <div class="card h-100 photo">
+                            <img
+                                src="/img/6.webp"
+                                class="card-img-top"
+                                alt="Imagine Cafea 5"
+                                data-bs-toggle="modal"
+                                data-bs-target="#galleryModal"
+                                data-bs-img="/img/6.webp"
+                                data-bs-title="Mocha dulce și aromată"
+                                style="cursor: pointer"
+                            />
+                            <div class="card-body">
+                                <p class="card-text">Mocha dulce și aromată.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 6 -->
+                    <div class="col">
+                        <div class="card h-100 photo">
+                            <img
+                                src="/img/gal-1.webp"
+                                class="card-img-top"
+                                alt="Imagine Cafea 6"
+                                data-bs-toggle="modal"
+                                data-bs-target="#galleryModal"
+                                data-bs-img="/img/gal-1.webp"
+                                data-bs-title="Un moment de relaxare cu cafea"
+                                style="cursor: pointer"
+                            />
+                            <div class="card-body">
+                                <p class="card-text">
+                                    Un moment de relaxare cu cafea.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bootstrap: Image Modal -->
+        <div
+            class="modal fade"
+            id="galleryModal"
+            tabindex="-1"
+            aria-labelledby="galleryModalLabel"
+            aria-hidden="true"
+        >
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="galleryModalLabel"></h5>
+                        <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Close"
+                        ></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <img
+                            src=""
+                            class="img-fluid"
+                            alt="Gallery Image"
+                            id="modalImage"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap: Responsive footer -->
+        <footer class="footer py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Despre Noi</h4>
+                        <p>
+                            Suntem pasionați de cafea și oferim cele mai bune
+                            produse pentru iubitorii de cafea din întreaga lume.
+                        </p>
+                    </div>
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Link-uri rapide</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="/index.html">Acasă</a></li>
+                            <li><a href="/meniu.html">Meniu</a></li>
+                            <li><a href="/desprenoi.php">Despre Noi</a></li>
+                            <li><a href="/Contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h4>Contact</h4>
+                        <p>Email: contact@cafeneaua-mea</p>
+                        <p>Telefon: +0 123 456 789</p>
+                    </div>
+                </div>
+                <div class="footer-bottom text-center mt-4">
+                    <p>
+                        &copy; 2025 Cafeneaua Mea. Toate drepturile rezervate.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap JS Bundle with Popper -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Custom JavaScript for Gallery Modal -->
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const galleryModal = document.getElementById("galleryModal");
+                if (galleryModal) {
+                    galleryModal.addEventListener(
+                        "show.bs.modal",
+                        function (event) {
+                            const button = event.relatedTarget;
+                            const imgSrc = button.getAttribute("data-bs-img");
+                            const title = button.getAttribute("data-bs-title");
+
+                            const modalTitle =
+                                galleryModal.querySelector(".modal-title");
+                            const modalImage =
+                                galleryModal.querySelector("#modalImage");
+
+                            modalTitle.textContent = title;
+                            modalImage.src = imgSrc;
+                        }
+                    );
+                }
+            });
+        </script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="/js/script.js"></script>
+    </body>
+</html>

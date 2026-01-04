@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Acasă - Cafeneaua Meau</title>
+        <!-- Bootstrap 5 CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="/style.css" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+        
+    </head>
+    <body>
+        <!-- Bootstrap: Responsive navbar with toggler -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <span id="liveClock" class="ms-3 fw-bold text-white"></span>
+                <a class="navbar-brand" href="/index.html">
+                    <img
+                        src="/img/coffee-cup.png"
+                        alt="Coffee Cup"
+                        height="40"
+                    />
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/meniu.html">Meniu</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a
+                                href="desprenoi.php"
+                                class="nav-link"
+                                id="aboutToggle"
+                                role="button"
+                                aria-expanded="false"
+                                >Despre Noi
+                            </a>
+
+                            <ul
+                                class="dropdown-menu"
+                                id="aboutMenu"
+                                aria-labelledby="aboutToggle"
+                            >
+                                <li>
+                                    <a class="dropdown-item" href="Contact.html"
+                                        >Contact</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Galerie.html">Galerie</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Evenimente.html"
+                                >Evenimente</a
+                            >
+                        </li>
+                    </ul>
+                    <!-- buton  zi - noapte -->
+                    <button id="themeToggle" class="btn btn-outline-dark ms-2">
+                        <i class="bi bi-moon"></i>    <!-- icoană începe “lună” = mod întunecat -->
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+
+        <!-- Bootstrap: Responsive hero section -->
+        <header class="banner">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h1 class="display-4">Bun venit la Cafeneaua Mea</h1>
+                        <p class="lead">
+                            Cele mai bune sortimente de cafea din întreaga lume,
+                            pentru momente perfecte.
+                        </p>
+                        <a href="/meniu.html" class="btn btn-primary button"
+                            >Vezi Meniul</a
+                        >
+                        <br />
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="container">
+
+            <!-- CARUSEL  -->
+            <div id="heroCarousel" class="carousel slide mb-5">
+            <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="/img/bg.webp" class="d-block w-100" alt="Slide 1">
+            <div class="carousel-caption"><h1>Descoperă aromele unice</h1></div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+            <img src="/img/coffee-grounds-mahcine.jpg" class="d-block w-100" alt="Slide 2">
+            <div class="carousel-caption"><h1>Artă în ceașcă</h1></div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+            <img src="/img/option_1.jpg" class="d-block w-100" alt="Slide 3">
+            <div class="carousel-caption"><h1>Coffea Arabica</h1></div>
+            </div>
+            </div>
+            <!-- Prev / Next -->
+            <button class="carousel-control-prev"  data-bs-target="#heroCarousel" data-bs-slide="prev" type="button">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next"  data-bs-target="#heroCarousel" data-bs-slide="next" type="button">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+            </div>
+            <!-- Bootstrap: Responsive product grid -->
+            <section class="popular-products py-5">
+                <h2 class="text-center mb-4">Produsele Noastre Populare</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="card h-100 product">
+                            <img
+                                src="/img/1.webp"
+                                class="card-img-top"
+                                alt="Espresso"
+                            />
+                            <div class="card-body">
+                                <h3 class="card-title">Espresso</h3>
+                                <p class="card-text">
+                                    O cafea intensă pentru cei care iubesc
+                                    aromele puternice.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 product">
+                            <img
+                                src="/img/2.webp"
+                                class="card-img-top"
+                                alt="Cappuccino"
+                            />
+                            <div class="card-body">
+                                <h3 class="card-title">Cappuccino</h3>
+                                <p class="card-text">
+                                    Perfect echilibru între espresso, lapte și
+                                    spumă.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 product">
+                            <img
+                                src="/img/5.webp"
+                                class="card-img-top"
+                                alt="Cold Brew"
+                            />
+                            <div class="card-body">
+                                <h3 class="card-title">Cold Brew</h3>
+                                <p class="card-text">
+                                    Cafea preparată la rece pentru o aromă unică
+                                    și răcoritoare.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </main>
+
+            <!-- Bootstrap: Responsive events section -->
+            <section class="events py-5">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h2 class="mb-4">Evenimente</h2>
+                        <p class="mb-4">
+                            Descoperă evenimentele noastre speciale dedicate
+                            iubitorilor de cafea.
+                        </p>
+                        <a
+                            href="/Evenimente.html"
+                            class="btn btn-primary button"
+                            >Vezi Detalii</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bootstrap: Responsive CTA section -->
+            <section class="cta py-5">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h2 class="mb-4">
+                            Transformă-ți ziua cu o cafea perfectă
+                        </h2>
+                        <p class="mb-4">
+                            Vizitează-ne și descoperă aromele unice din meniul
+                            nostru.
+                        </p>
+                        <a href="/Contact.html" class="btn btn-primary button"
+                            >Contactează-ne</a
+                        >
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+
+        <!-- Bootstrap: Responsive footer -->
+        <footer class="footer py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Despre Noi</h4>
+                        <p>
+                            Suntem pasionați de cafea și oferim cele mai bune
+                            produse pentru iubitorii de cafea.
+                        </p>
+                    </div>
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Link-uri rapide</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="/index.html">Acasă</a></li>
+                            <li><a href="/meniu.html">Meniu</a></li>
+                            <li><a href="/desprenoi.php">Despre Noi</a></li>
+                            <li><a href="/Contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h4>Contact</h4>
+                        <p>Email: contact@cafeneaua-mea</p>
+                        <p>Telefon: +0 123 456 789</p>
+                    </div>
+                </div>
+                <div class="footer-bottom text-center mt-4">
+                    <p>
+                        &copy; 2025 Cafeneaua Mea. Toate drepturile rezervate.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+<!-- Bootstrap bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Script personal – DUPĂ buton -->
+<script src="/js/script.js"></script>
+</body>
+</html>

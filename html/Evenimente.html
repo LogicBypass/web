@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Evenimente - Cafeneaua Mea</title>
+        <!-- Bootstrap 5 CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <!-- Bootstrap Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css"
+        />
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <!-- Bootstrap: Responsive navbar with toggler -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <span id="liveClock" class="ms-3 fw-bold text-white"></span>
+                <a class="navbar-brand" href="/index.html">
+                    <img
+                        src="/img/coffee-cup.png"
+                        alt="Coffee Cup"
+                        height="40"
+                    />
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/meniu.html">Meniu</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <!-- buton + link real -->
+                            <a
+                                href="/desprenoi.php"
+                                class="nav-link dropdown-toggle"
+                                id="aboutToggle"
+                                role="button"
+                                aria-expanded="false"
+                                >Despre Noi</a
+                            >
+
+                            <ul
+                                class="dropdown-menu"
+                                id="aboutMenu"
+                                aria-labelledby="aboutToggle"
+                            >
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="/Contact.html"
+                                        >Contact</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Galerie.html">Galerie</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/Evenimente.html"
+                                >Evenimente</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="container py-5">
+            <section class="events">
+                <div class="text-center mb-5">
+                    <h1 class="display-4">Evenimentele Noastre</h1>
+                    <p class="lead">
+                        Descoperă evenimentele speciale organizate de magazinul
+                        nostru de cafea. Fie că ești pasionat de cafele speciale
+                        sau cauți să înveți mai multe despre arta cafelei, avem
+                        ceva pentru toată lumea!
+                    </p>
+                </div>
+
+                <!-- Event Cards -->
+                <div class="row g-4">
+                    <!-- Barista Workshop -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h2 class="h4">Atelier de Barista</h2>
+                                <div class="mb-3">
+                                    <p class="mb-1">
+                                        <i class="bi bi-calendar-event"></i>
+                                        <strong>Data:</strong> 25 Februarie 2025
+                                    </p>
+                                    <p class="mb-1">
+                                        <i class="bi bi-geo-alt"></i>
+                                        <strong>Locație:</strong> Chisinau
+                                    </p>
+                                </div>
+                                <p class="card-text">
+                                    Învață tehnici profesionale de preparare a
+                                    cafelei sub îndrumarea unui barista
+                                    experimentat.
+                                </p>
+                                <a
+                                    href="/inscriere.html"
+                                    class="btn btn-primary"
+                                    >Înscrie-te acum</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coffee Tasting -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h2 class="h4">Degustare de Cafea</h2>
+                                <div class="mb-3">
+                                    <p class="mb-1">
+                                        <i class="bi bi-calendar-event"></i>
+                                        <strong>Data:</strong> 10 Martie 2025
+                                    </p>
+                                    <p class="mb-1">
+                                        <i class="bi bi-geo-alt"></i>
+                                        <strong>Locație:</strong> Chisinau
+                                    </p>
+                                </div>
+                                <p class="card-text">
+                                    Descoperă aromele unice ale cafelelor din
+                                    diferite colțuri ale lumii.
+                                </p>
+                                <a
+                                    href="/inscriere.html"
+                                    class="btn btn-primary"
+                                    >Participă</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- New Product Launch -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h2 class="h4">Lansare Produs Nou</h2>
+                                <div class="mb-3">
+                                    <p class="mb-1">
+                                        <i class="bi bi-calendar-event"></i>
+                                        <strong>Data:</strong> 20 Martie 2025
+                                    </p>
+                                    <p class="mb-1">
+                                        <i class="bi bi-geo-alt"></i>
+                                        <strong>Locație:</strong> Chisinau
+                                    </p>
+                                </div>
+                                <p class="card-text">
+                                    Fii printre primii care degustă noua noastră
+                                    cafea premium.
+                                </p>
+                                <a
+                                    href="/inscriere.html"
+                                    class="btn btn-primary"
+                                    >Află mai multe</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Details Accordion -->
+                <div class="accordion mt-5" id="eventDetailsAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button
+                                class="accordion-button"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne"
+                                aria-expanded="true"
+                                aria-controls="collapseOne"
+                            >
+                                Detalii despre Evenimente
+                            </button>
+                        </h2>
+                        <div
+                            id="collapseOne"
+                            class="accordion-collapse collapse show"
+                            aria-labelledby="headingOne"
+                            data-bs-parent="#eventDetailsAccordion"
+                        >
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h3 class="h5">Atelier de Barista</h3>
+                                        <ul class="list-unstyled">
+                                            <li>
+                                                <i class="bi bi-clock"></i>
+                                                Durată: 2 ore
+                                            </li>
+                                            <li>
+                                                <i class="bi bi-people"></i>
+                                                Locuri disponibile: 10
+                                            </li>
+                                            <li>
+                                                <i
+                                                    class="bi bi-currency-euro"
+                                                ></i>
+                                                Preț: 50€
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h5">Degustare de Cafea</h3>
+                                        <ul class="list-unstyled">
+                                            <li>
+                                                <i class="bi bi-clock"></i>
+                                                Durată: 1.5 ore
+                                            </li>
+                                            <li>
+                                                <i class="bi bi-people"></i>
+                                                Locuri disponibile: 15
+                                            </li>
+                                            <li>
+                                                <i
+                                                    class="bi bi-currency-euro"
+                                                ></i>
+                                                Preț: 30€
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bootstrap: Responsive footer -->
+        <footer class="footer py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Despre Noi</h4>
+                        <p>
+                            Suntem pasionați de cafea și oferim cele mai bune
+                            produse pentru iubitorii de cafea din întreaga lume.
+                        </p>
+                    </div>
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Link-uri rapide</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="/index.html">Acasă</a></li>
+                            <li><a href="/meniu.html">Meniu</a></li>
+                            <li><a href="/desprenoi.php">Despre Noi</a></li>
+                            <li><a href="/Contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h4>Contact</h4>
+                        <p>Email: contact@cafeneaua-mea</p>
+                        <p>Telefon: +0 123 456 789</p>
+                        <p>Adresă: Chisinau</p>
+                    </div>
+                </div>
+                <div class="footer-bottom text-center mt-4">
+                    <p>
+                        &copy; 2025 Cafeneaua Mea. Toate drepturile rezervate.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap JS Bundle with Popper -->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="/js/script.js"></script>
+    </body>
+</html>

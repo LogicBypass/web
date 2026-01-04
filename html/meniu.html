@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Meniu - Cafeneaua Mea</title>
+        <!-- Bootstrap 5 CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <!-- Bootstrap: Responsive navbar with toggler -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <span id="liveClock" class="ms-3 fw-bold text-white"></span>
+                <a class="navbar-brand" href="/index.html">
+                    <img
+                        src="/img/coffee-cup.png"
+                        alt="Coffee Cup"
+                        height="40"
+                    />
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/meniu.html"
+                                >Meniu</a
+                            >
+                        </li>
+                        <li class="nav-item dropdown">
+                            <!-- buton + link real -->
+                            <a
+                                href="/desprenoi.php"
+                                class="nav-link dropdown-toggle"
+                                id="aboutToggle"
+                                role="button"
+                                aria-expanded="false"
+                                >Despre Noi</a
+                            >
+
+                            <ul
+                                class="dropdown-menu"
+                                id="aboutMenu"
+                                aria-labelledby="aboutToggle"
+                            >
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="/Contact.html"
+                                        >Contact</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Galerie.html">Galerie</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Evenimente.html"
+                                >Evenimente</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container py-5">
+            <section class="menu">
+                <div class="text-center mb-5">
+                    <h1 class="display-4">Meniul Nostru</h1>
+                    <p class="lead">
+                        Descoperă sortimentele noastre de cafea proaspăt
+                        preparată și alte băuturi delicioase.
+                    </p>
+                </div>
+
+                <!-- Bootstrap: Responsive menu grid -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <!-- Menu Item 1 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/1.webp"
+                                class="card-img-top"
+                                alt="Espresso"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Espresso</h2>
+                                <p class="card-text">
+                                    O cafea intensă și concentrată, perfectă
+                                    pentru iubitorii de arome puternice.
+                                </p>
+                                <span class="badge bg-primary">8 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 2 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/2.webp"
+                                class="card-img-top"
+                                alt="Cappuccino"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Cappuccino</h2>
+                                <p class="card-text">
+                                    Amestec perfect de espresso, lapte aburit și
+                                    spumă fină.
+                                </p>
+                                <span class="badge bg-primary">12 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 3 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/3.webp"
+                                class="card-img-top"
+                                alt="Caffe Latte"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Caffe Latte</h2>
+                                <p class="card-text">
+                                    Espresso combinat cu mult lapte cremos
+                                    pentru o experiență de neuitat.
+                                </p>
+                                <span class="badge bg-primary">14 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 4 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/4.webp"
+                                class="card-img-top"
+                                alt="Mocha"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Mocha</h2>
+                                <p class="card-text">
+                                    O combinație delicioasă de ciocolată,
+                                    espresso și lapte.
+                                </p>
+                                <span class="badge bg-primary">15 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 5 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/5.webp"
+                                class="card-img-top"
+                                alt="Cold Brew"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Cold Brew</h2>
+                                <p class="card-text">
+                                    Cafea preparată la rece pentru un gust
+                                    răcoritor și echilibrat.
+                                </p>
+                                <span class="badge bg-primary">10 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 6 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/6.webp"
+                                class="card-img-top"
+                                alt="Matcha Latte"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Matcha Latte</h2>
+                                <p class="card-text">
+                                    Un amestec sănătos de pudră de matcha și
+                                    lapte spumat.
+                                </p>
+                                <span class="badge bg-primary">18 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 7 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/7.webp"
+                                class="card-img-top"
+                                alt="Americano"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Americano</h2>
+                                <p class="card-text">
+                                    Cafea intensă și aromată, perfectă pentru
+                                    cei care iubesc un gust clasic.
+                                </p>
+                                <span class="badge bg-primary">9 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 8 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/8.webp"
+                                class="card-img-top"
+                                alt="Ice Americano"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Ice Americano</h2>
+                                <p class="card-text">
+                                    O băutură răcoritoare cu cafea intensă și
+                                    cuburi de gheață.
+                                </p>
+                                <span class="badge bg-primary">10 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 9 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/raff.webp"
+                                class="card-img-top"
+                                alt="Raff"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Raff</h2>
+                                <p class="card-text">
+                                    O cafea cremoasă cu note subtile de vanilie,
+                                    perfectă pentru momente de relaxare.
+                                </p>
+                                <span class="badge bg-primary">14 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 10 -->
+                    <div class="col">
+                        <div class="card h-100 menu-item">
+                            <img
+                                src="/img/9.webp"
+                                class="card-img-top"
+                                alt="Coffee Surpriză"
+                            />
+                            <div class="card-body">
+                                <h2 class="card-title h4">Coffee Surpriză</h2>
+                                <p class="card-text">
+                                    O băutură specială, creată pentru a-ți
+                                    surprinde papilele gustative.
+                                </p>
+                                <span class="badge bg-primary">15 Lei</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bootstrap: Responsive footer -->
+        <footer class="footer py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Despre Noi</h4>
+                        <p>
+                            Suntem pasionați de cafea și oferim cele mai bune
+                            produse pentru iubitorii de cafea.
+                        </p>
+                    </div>
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Link-uri rapide</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="/index.html">Acasă</a></li>
+                            <li><a href="/meniu.html">Meniu</a></li>
+                            <li><a href="/desprenoi.php">Despre Noi</a></li>
+                            <li><a href="/Contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h4>Contact</h4>
+                        <p>Email: contact@cafeneaua-mea</p>
+                        <p>Telefon: +0 123 456 789</p>
+                    </div>
+                </div>
+                <div class="footer-bottom text-center mt-4">
+                    <p>
+                        &copy; 2025 Cafeneaua Mea. Toate drepturile rezervate.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap JS Bundle with Popper -->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="/js/script.js"></script>
+    </body>
+</html>

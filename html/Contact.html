@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact - Cafeneaua Mea</title>
+        <!-- Bootstrap 5 CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <!-- Bootstrap: Responsive navbar with toggler -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+                <span id="liveClock" class="ms-3 fw-bold text-white"></span>
+                <a class="navbar-brand" href="/index.html">
+                    <img
+                        src="/img/coffee-cup.png"
+                        alt="Coffee Cup"
+                        height="40"
+                    />
+                </a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/meniu.html">Meniu</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <!-- buton + link real -->
+                            <a
+                                href="/desprenoi.php"
+                                class="nav-link dropdown-toggle"
+                                id="aboutToggle"
+                                role="button"
+                                aria-expanded="false"
+                                >Despre Noi</a
+                            >
+
+                            <ul
+                                class="dropdown-menu"
+                                id="aboutMenu"
+                                aria-labelledby="aboutToggle"
+                            >
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="/Contact.html"
+                                        >Contact</a
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Galerie.html">Galerie</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Evenimente.html"
+                                >Evenimente</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container py-5">
+            <section class="contact-section">
+                <div class="text-center mb-5">
+                    <h1 class="display-4">Contactează-ne</h1>
+                    <p class="lead">Ai întrebări? Suntem aici să te ajutăm!</p>
+                </div>
+
+                <div class="row">
+                    <!-- Contact Information -->
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h2 class="h4 mb-4">Informații de Contact</h2>
+                                <div class="mb-3">
+                                    <i class="bi bi-envelope"></i>
+                                    <p>
+                                        <strong>Email:</strong>
+                                        contact@cafeneaua-mea
+                                    </p>
+                                </div>
+                                <div class="mb-3">
+                                    <i class="bi bi-telephone"></i>
+                                    <p>
+                                        <strong>Telefon:</strong> +0 123 456 789
+                                    </p>
+                                </div>
+                                <div class="mb-3">
+                                    <i class="bi bi-geo-alt"></i>
+                                    <p><strong>Adresă:</strong> Chisinau</p>
+                                </div>
+                                <div class="mt-4">
+                                    <h3 class="h5 mb-3">Social Media</h3>
+                                    <div class="d-flex gap-3">
+                                        <a
+                                            href="https://facebook.com"
+                                            target="_blank"
+                                            class="btn btn-outline-primary"
+                                        >
+                                            <i class="bi bi-facebook"></i>
+                                            Facebook
+                                        </a>
+                                        <a
+                                            href="https://instagram.com"
+                                            target="_blank"
+                                            class="btn btn-outline-danger"
+                                        >
+                                            <i class="bi bi-instagram"></i>
+                                            Instagram
+                                        </a>
+                                        <a
+                                            href="https://twitter.com"
+                                            target="_blank"
+                                            class="btn btn-outline-info"
+                                        >
+                                            <i class="bi bi-twitter"></i>
+                                            Twitter
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="col-md-8">
+                        <div class="card">
+                            <div class="card-body">
+                                <h2 class="h4 mb-4">Trimite‑ne un mesaj</h2>
+
+                                <!--  id + needs‑validation  -->
+                                <form
+                                    id="contactForm"
+                                    class="needs-validation"
+                                    novalidate
+                                >
+                                    <!-- CÂMP NUME -->
+                                    <div class="mb-3">
+                                        <label for="name" class="form-label"
+                                            >Nume</label
+                                        >
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="name"
+                                            name="name"
+                                            placeholder="Numele tău"
+                                            required
+                                            minlength="2"
+                                            maxlength="50"
+                                            pattern="^[A-Za-zÀ-ȕ\s]+$"
+                                        />
+                                        <div class="invalid-feedback">
+                                            Numele trebuie să conţină minimum 2
+                                            litere și doar caractere alfabetice.
+                                        </div>
+                                    </div>
+
+                                    <!-- CÂMP EMAIL -->
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label"
+                                            >Email</label
+                                        >
+                                        <input
+                                            type="email"
+                                            class="form-control"
+                                            id="email"
+                                            name="email"
+                                            placeholder="Email‑ul tău"
+                                            required
+                                        />
+                                        <div class="invalid-feedback">
+                                            Introdu o adresă de email validă.
+                                        </div>
+                                    </div>
+
+                                    <!-- CÂMP MESAJ -->
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label"
+                                            >Mesaj</label
+                                        >
+                                        <textarea
+                                            class="form-control"
+                                            id="message"
+                                            name="message"
+                                            rows="5"
+                                            placeholder="Scrie mesajul tău aici..."
+                                            required
+                                            minlength="10"
+                                        ></textarea>
+                                        <div class="invalid-feedback">
+                                            Mesajul trebuie să aibă cel puţin 10
+                                            caractere.
+                                        </div>
+                                    </div>
+
+                                    <button
+                                        type="submit"
+                                        class="btn btn-primary"
+                                    >
+                                        Trimite
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bootstrap: Responsive footer -->
+        <footer class="footer py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Despre Noi</h4>
+                        <p>
+                            Suntem pasionați de cafea și oferim cele mai bune
+                            produse pentru iubitorii de cafea din întreaga lume.
+                        </p>
+                    </div>
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h4>Link-uri rapide</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="/index.html">Acasă</a></li>
+                            <li><a href="/meniu.html">Meniu</a></li>
+                            <li><a href="/desprenoi.php">Despre Noi</a></li>
+                            <li><a href="/Contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h4>Contact</h4>
+                        <p>Email: contact@cafeneaua-mea</p>
+                        <p>Telefon: +0 123 456 789</p>
+                        <p>Adresă: Chisinau</p>
+                    </div>
+                </div>
+                <div class="footer-bottom text-center mt-4">
+                    <p>
+                        &copy; 2025 Cafeneaua Mea. Toate drepturile rezervate.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Bootstrap Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css"
+        />
+
+        <!-- Bootstrap JS Bundle with Popper -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Form Validation Script -->
+        <script>
+            // Form validation
+            (function () {
+                "use strict";
+                var forms = document.querySelectorAll(".needs-validation");
+                Array.prototype.slice.call(forms).forEach(function (form) {
+                    form.addEventListener(
+                        "submit",
+                        function (event) {
+                            if (!form.checkValidity()) {
+                                event.preventDefault();
+                                event.stopPropagation();
+                            }
+                            form.classList.add("was-validated");
+                        },
+                        false
+                    );
+                });
+            })();
+        </script>
+        <script src="/js/script.js"></script>
+    </body>
+</html>
